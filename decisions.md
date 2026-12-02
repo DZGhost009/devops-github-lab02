@@ -1,6 +1,5 @@
-
 # Transaction decisions
 
-- APPROVE: Required checks passed.
-- VERIFY: The transaction needs manual review.
-- DECLINE: The transaction failed a required check.
+- APPROVE: Use when all required checks have passed and no manual review is needed.
+- VERIFY: Use when information is incomplete or the transaction needs manual review.
+- DECLINE: Use when at least one required check has failed.
